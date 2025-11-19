@@ -1,0 +1,5 @@
+services:
+  exiftool-ubuntu24:
+    image: ${ORG_PREFIX}public.container.imagemagick-ubuntu:${VERSION_TAG:-imagemagick-ubuntu24-latest}
+    build: .
+    command: magick -version && magick identify -list format
